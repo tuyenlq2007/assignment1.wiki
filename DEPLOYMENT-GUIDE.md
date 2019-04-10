@@ -1,23 +1,23 @@
 
-* install ubuntu, cuda, Tensorflow
+# install ubuntu, cuda, Tensorflow
 * https://www.youtube.com/watch?v=rILtTjrecQc
 
-* install caffe-gpu
+# install caffe-gpu
 * http://caffe.berkeleyvision.org/install_apt.html
 
 
-* Ubuntu commands
+# Ubuntu commands
 * open bashrc
 * 	gedit ~/.bashrc
 
 * save
 * 	source ~/.bashrc
 
-* Install caffe ubuntu
+# Install caffe ubuntu
 * 	https://www.youtube.com/watch?v=DnIs4DRjNL4
 * https://chunml.github.io/ChunML.github.io/project/Installing-Caffe-Ubuntu/
 
-* Set caffe env
+# Set caffe env
 * 	export PATH=/usr/local/cuda-8.0/bin:$PATH
 * 	export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH
 * 	export CAFFE_ROOT=/Caffe
